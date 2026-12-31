@@ -1,1 +1,10 @@
-{}
+{
+  "description": "A professional company website presenting CyberSphere Studio’s services, expertise, and information to help visitors understand the business and connect with its team.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
